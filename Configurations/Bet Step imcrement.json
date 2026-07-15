@@ -1,0 +1,9 @@
+{
+    "betting_configs": [
+      {
+        "config_key": "bet_step",
+        "config_value": "0.8",
+        "description": "Bet increment step"
+      }
+    ]
+  }

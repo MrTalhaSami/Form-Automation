@@ -1,0 +1,19 @@
+{
+    "missions": [
+        {
+            "name": "Beat the Boss",
+            "description": "Defeat the Lord Margrus",
+            "mission_type": "primary",
+            "difficulty": "medium",
+            "hardness": 79,
+            "default_bet": 6.0,
+            "bet_ratio": 5,
+            "value": 1,
+            "level": 4,
+            "is_active": true,
+			"min_bet":6,
+            "max_bet":12
+
+        }
+    ]
+}

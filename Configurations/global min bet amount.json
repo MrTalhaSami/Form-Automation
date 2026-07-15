@@ -1,0 +1,9 @@
+{
+  "betting_configs": [
+    {
+      "config_key": "min_bet",
+      "config_value": "4",
+      "description": "Minimum bet amount"
+    }
+  ]
+}

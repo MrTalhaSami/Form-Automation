@@ -1,0 +1,15 @@
+✅ Successfully connected to Gmail IMAP
+📬 Opening INBOX...
+✅ INBOX opened successfully
+❌ No 6-digit OTP found in email content
+🔍 Email content preview: 		<div style=3D"font-family: Arial, sans-serif; max-width: 600px; margin: 0=
+ auto; padding: 20px;">
+			<h2 style=3D"color: #333;">New Login Alert</h2>
+			<p>Hello From Luxodd,</p>
+			<p>We detected a...
+🔌 Connection closed
+✅ Successfully connected to Gmail IMAP
+📬 Opening INBOX...
+✅ INBOX opened successfully
+✅ Found OTP: 060727
+🔌 Connection closed

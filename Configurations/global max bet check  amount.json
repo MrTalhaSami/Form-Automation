@@ -1,0 +1,9 @@
+{
+  "betting_configs": [
+    {
+      "config_key": "max_bet",
+      "config_value": "12",
+      "description": "Maximum bet amount"
+    }
+  ]
+}

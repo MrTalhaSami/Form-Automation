@@ -1,0 +1,8 @@
+✅ Successfully connected to Gmail IMAP
+📬 Opening INBOX...
+✅ INBOX opened successfully
+✅ Successfully connected to Gmail IMAP
+📬 Opening INBOX...
+✅ INBOX opened successfully
+✅ Found OTP: 311663
+🔌 Connection closed

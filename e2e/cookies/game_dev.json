@@ -1,0 +1,75 @@
+{
+  "cookies": [
+    {
+      "name": "token",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NTc3NDEyMTksInJvbGUiOiJnYW1lX2RldiIsInVzZXIiOiI2YzMwOWZlZi05MDE3LTQzMzAtYTdmMy04MTdhMTU5YjZkMzgifQ.blEHgaYE3l1CXBvCzaz7Pjcc23tLLuJRhweTOScCM44",
+      "domain": "staging-admin.luxodd.com",
+      "path": "/",
+      "expires": 1757741220.381762,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "type",
+      "value": "game_dev",
+      "domain": "staging-admin.luxodd.com",
+      "path": "/",
+      "expires": 1757741220.381849,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "user_id",
+      "value": "6c309fef-9017-4330-a7f3-817a159b6d38",
+      "domain": "staging-admin.luxodd.com",
+      "path": "/",
+      "expires": 1757741220.381861,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "role",
+      "value": "game_dev",
+      "domain": "staging-admin.luxodd.com",
+      "path": "/",
+      "expires": 1757741220.381885,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Strict"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://staging-admin.luxodd.com",
+      "localStorage": [
+        {
+          "name": "theme",
+          "value": "dark"
+        },
+        {
+          "name": "token",
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NTc3NDEyMTksInJvbGUiOiJnYW1lX2RldiIsInVzZXIiOiI2YzMwOWZlZi05MDE3LTQzMzAtYTdmMy04MTdhMTU5YjZkMzgifQ.blEHgaYE3l1CXBvCzaz7Pjcc23tLLuJRhweTOScCM44"
+        },
+        {
+          "name": "type",
+          "value": "game_dev"
+        },
+        {
+          "name": "user_id",
+          "value": "6c309fef-9017-4330-a7f3-817a159b6d38"
+        },
+        {
+          "name": "role",
+          "value": "game_dev"
+        },
+        {
+          "name": "profile",
+          "value": "{\"user_id\":\"6c309fef-9017-4330-a7f3-817a159b6d38\",\"game_handle\":\"Shaleem QA\",\"pin\":\"$2a$14$zum7fCNYUM7F6N4upZwEU.Zp6puC8u.4kXuwDqqmbLEq8L.jo4wPq\",\"x_payment_id\":\"9va4sdf5f1xdw6kknbnatupozsfgppfgeef7pzz1es\",\"email\":\"shaleem.luxodd@gmail.com\",\"account_type\":\"full\",\"created_at\":\"0001-01-01T00:00:00Z\",\"updated_at\":\"2025-09-12T05:12:12.088824Z\",\"deleted_at\":null,\"first_name\":\"Shaleem\",\"last_name\":\"Shahzad\",\"birthday\":\"0001-01-01T00:00:00Z\",\"gender\":\"male\",\"access_level\":\"game_dev\",\"profile_picture\":\"https://lh3.googleusercontent.com/a/ACg8ocLADtzO0WOjGLdqs0MXVnooRdWbwvYaN0p8GSG1QmN6shh1Sw=s96-c\",\"cardknox_user_id\":\"c112453250\",\"balance\":7,\"salt\":\"806f7104-3e13-476f-81e8-84c13ff47916\",\"roles\":[\"super_admin\",\"merchant\",\"game_dev\"]}"
+        }
+      ]
+    }
+  ]
+}

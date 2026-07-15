@@ -1,0 +1,9 @@
+{
+    "betting_configs": [
+      {
+        "config_key": "max_total_payout",
+        "config_value": "50",
+        "description": "Maximum total payout allowed to procedd"
+      }
+    ]
+  }
